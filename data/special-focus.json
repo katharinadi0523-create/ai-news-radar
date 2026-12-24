@@ -1,16 +1,14 @@
 {
-  "generated_at": "2026-12-24T04:45:01.472873Z",
+  "generated_at": "2026-12-24T12:19:02.375773Z",
   "window_days": 3,
-  "source_generated_at": "2026-12-24T04:41:06.486455Z",
+  "source_generated_at": "2026-12-24T12:14:37.146205Z",
   "source_window_hours": 24,
   "source_topic_filter": "ai_tech_robotics",
   "output_name": "special-focus",
   "section_count": 6,
-  "total_items": 214,
-  "official_error_count": 1,
-  "official_errors": [
-    "https://www.youtube.com/feeds/videos.xml?channel_id=UCQRc3PMlCsoodxbR4IsglKQ: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCQRc3PMlCsoodxbR4IsglKQ"
-  ],
+  "total_items": 217,
+  "official_error_count": 0,
+  "official_errors": [],
   "sections": [
     {
       "id": "openclaw",
@@ -26,7 +24,7 @@
           "url": "https://www.woshipm.com/?p=6515597",
           "published_at": null,
           "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "openclaw"
@@ -42,7 +40,7 @@
     {
       "id": "palantir",
       "name": "Palantir",
-      "count": 4,
+      "count": 3,
       "items": [
         {
           "id": "f315f42f2b1ba22fb3b33a7498ab646c830ed197",
@@ -94,34 +92,35 @@
           ],
           "monitor_class": "other",
           "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "98a37b537adc320139c18b3c4ceb1435d7df0901",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "bit.ly",
-          "title": "Palantir 年终全员大会变成了 Alex Karp 的 10 分钟恋爱建议时间",
-          "url": "https://bit.ly/4gMXA4X",
-          "published_at": "2026-12-21T08:16:00.182000Z",
-          "first_seen_at": "2026-12-21T16:43:24.933812Z",
-          "last_seen_at": "2026-12-21T16:43:24.933812Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "palantir"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
         }
       ],
       "source_mode": "mixed",
       "official_count": 0,
-      "other_count": 4
+      "other_count": 3
     },
     {
       "id": "knowledge-graph",
       "name": "知识图谱",
       "count": 4,
       "items": [
+        {
+          "id": "b265b61a5a0297a0aec4567adaa439853b17ba7a",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "迈向供应链世界模型：LLM驱动的知识图谱推理用于逻辑一致的合成数据生成",
+          "url": "https://arxiv.org/abs/2605.26823",
+          "published_at": "2026-12-24T05:15:13.567000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 2,
+          "watch_matched_terms": [
+            "知识图谱",
+            "图谱"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
         {
           "id": "1dc9d0f3e33b240b2d46ddd9381949f6f88c0a61",
           "site_id": "aihot",
@@ -131,7 +130,7 @@
           "url": "https://arxiv.org/abs/2612.39186",
           "published_at": "2026-12-24T04:10:07.272000Z",
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 2,
           "watch_matched_terms": [
             "知识图谱",
@@ -149,24 +148,6 @@
           "url": "https://arxiv.org/abs/2612.09093",
           "published_at": "2026-12-22T03:23:33.331000Z",
           "first_seen_at": "2026-12-22T04:11:20.969833Z",
-          "last_seen_at": "2026-12-22T04:11:20.969833Z",
-          "watch_score": 2,
-          "watch_matched_terms": [
-            "知识图谱",
-            "图谱"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "183a3150b2ed358fc57940ed70458003fe242b89",
-          "site_id": "tophub",
-          "site_name": "TopHub",
-          "source": "开源中国 · 热门资讯",
-          "title": "qOntology 开源本体工程平台 v1.1.7 版本更新：升级 AI 辅助建模能力，新增知识图谱抽取消息提醒",
-          "url": "https://www.oschina.net/news/504423",
-          "published_at": null,
-          "first_seen_at": "2026-12-21T06:54:24.436336Z",
           "last_seen_at": "2026-12-22T04:11:20.969833Z",
           "watch_score": 2,
           "watch_matched_terms": [
@@ -201,7 +182,7 @@
     {
       "id": "skills",
       "name": "Skills",
-      "count": 59,
+      "count": 60,
       "items": [
         {
           "id": "6a74279f7e9c64418b19f71c64fe0db979ee6600",
@@ -212,7 +193,7 @@
           "url": "https://juejin.cn/post/7721960987288944666",
           "published_at": null,
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "skill",
@@ -231,7 +212,7 @@
           "url": "https://juejin.cn/post/7720948298132504614",
           "published_at": null,
           "first_seen_at": "2026-12-23T04:36:53.467241Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 2,
           "watch_matched_terms": [
             "skills",
@@ -313,6 +294,91 @@
           "monitor_class_label": "其他来源"
         },
         {
+          "id": "61a7ae62530acc863c6d5a467698ca9107f4beca",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "人人都是产品经理 · 日榜",
+          "title": "AI产品经理技能11：一文读懂 Agent 开发的四个阶段 从硬编码、智能体框架、工作流编排到 Harness",
+          "url": "https://www.woshipm.com/?p=6516084",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "技能"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "fb00f0f428335e8a28b645bb2f1e3ec7805077a8",
+          "site_id": "techurls",
+          "site_name": "TechURLs",
+          "source": "TechRadar",
+          "title": "Workers replaced by AI are being approached by their former employers to share their skills — but often at much lower pay",
+          "url": "https://www.techradar.com/pro/workers-replaced-by-ai-are-being-approached-by-their-former-employers-to-share-their-skills-but-often-at-much-lower-pay",
+          "published_at": "2026-12-24T11:25:00Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "skills"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "ede6fd290018addb8ca34460f47a8c316b4d48cb",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "tinycashflow.com",
+          "title": "Show HN: TinyCashflow，一款带有 MCP 服务器的电子表格式理财应用",
+          "url": "https://tinycashflow.com/ai",
+          "published_at": "2026-12-24T10:55:46.409000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "mcp"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "14fea1cd7cc3fa7e8569b9ca14c88fa4041d9cbb",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.producthunt.com",
+          "title": "Things MCP - 让你的 AI 助手在 Things 中整理待办事项",
+          "url": "https://www.producthunt.com/r/QSN3IEJP4LRNVX",
+          "published_at": "2026-12-24T08:15:43.093000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "mcp"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "437f207c763a8feb3eeab48004b5e4d9cebeff57",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "面向智能体强化学习的动态技能生命周期管理",
+          "url": "https://arxiv.org/abs/2605.10923",
+          "published_at": "2026-12-24T05:15:13.567000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "技能"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
           "id": "ec64cb8c46d7074fb6752a3fcfdb54501bdf09b9",
           "site_id": "tophub",
           "site_name": "TopHub",
@@ -321,7 +387,7 @@
           "url": "https://blog.csdn.net/weixin_56622231/article/details/172892924",
           "published_at": null,
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "mcp"
@@ -338,7 +404,7 @@
           "url": "https://www.anquanke.com/post/id/316692",
           "published_at": null,
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "技能"
@@ -355,7 +421,7 @@
           "url": "https://www.oschina.net/news/504505",
           "published_at": null,
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "mcp"
@@ -372,10 +438,27 @@
           "url": "https://www.anquanke.com/post/id/316698",
           "published_at": null,
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "技能"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "1efa7bacab1c0094797792cde01ae19cff146759",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "36Kr",
+          "title": "Over a Year Without Hand-Writing Code, the Team Even Canceled Its Long-Term Roadmap: The Father of Claude Code Reveals the Latest AI Programming Workflow",
+          "url": "https://36kr.com/p/4125665777160704",
+          "published_at": "2026-12-24T04:35:46.046000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "workflow"
           ],
           "monitor_class": "other",
           "monitor_class_label": "其他来源"
@@ -440,7 +523,7 @@
           "url": "https://www.woshipm.com/?p=6515979",
           "published_at": null,
           "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "skill"
@@ -508,7 +591,7 @@
           "url": "https://www.oschina.net/news/504492",
           "published_at": null,
           "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "mcp"
@@ -627,7 +710,7 @@
           "url": "https://arxiv.org/abs/2608.01678",
           "published_at": "2026-12-23T03:15:40.562000Z",
           "first_seen_at": "2026-12-23T04:36:53.467241Z",
-          "last_seen_at": "2026-12-23T04:36:53.467241Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "技能"
@@ -712,7 +795,7 @@
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
           "published_at": null,
           "first_seen_at": "2026-12-22T12:04:47.702570Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "skill"
@@ -763,7 +846,7 @@
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
           "published_at": "2026-12-22T11:51:10.754000Z",
           "first_seen_at": "2026-12-22T12:04:47.702570Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "skill"
@@ -780,7 +863,7 @@
           "url": "https://www.bilibili.com/video/av117823670066542",
           "published_at": null,
           "first_seen_at": "2026-12-22T04:11:20.969833Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "技能"
@@ -1127,102 +1210,53 @@
           ],
           "monitor_class": "other",
           "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "c4dcf117c378c4b692a795a1cd00103800c074cc",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.producthunt.com",
-          "title": "Pitch MCP - 从你的工具中提取上下文，生成符合品牌风格的演示文稿",
-          "url": "https://www.producthunt.com/r/ZTU2BVJGGTFB4F",
-          "published_at": "2026-12-21T10:55:41.095000Z",
-          "first_seen_at": "2026-12-21T16:43:24.933812Z",
-          "last_seen_at": "2026-12-23T11:52:50.308964Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "mcp"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "874d3349d06023b0653283c9815910421084f8af",
-          "site_id": "aibase",
-          "site_name": "AIbase",
-          "source": "AIbase",
-          "title": "百度搜索资源平台上线“百度收录 Skill”，面向 Agent 创作 HTML 设每日主链5条配额",
-          "url": "https://www.aibase.com/news/33013",
-          "published_at": "2026-12-21T06:54:24.436336Z",
-          "first_seen_at": "2026-12-21T06:54:24.436336Z",
-          "last_seen_at": "2026-12-21T23:23:56.883624Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "skill"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "35250c72533cd8305aea0915e6d2d116278606f1",
-          "site_id": "tophub",
-          "site_name": "TopHub",
-          "source": "人人都是产品经理 · 日榜",
-          "title": "用 GPT-6.3Astra 做PPT，再一次夺走你的卧槽，附 Skill",
-          "url": "https://www.woshipm.com/?p=6513746",
-          "published_at": null,
-          "first_seen_at": "2026-12-21T06:54:24.436336Z",
-          "last_seen_at": "2026-12-21T23:23:56.883624Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "skill"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "188563193446562b8835c9aacb6669ed62b4e8bc",
-          "site_id": "tophub",
-          "site_name": "TopHub",
-          "source": "人人都是产品经理 · 日榜",
-          "title": "电商千万级卖家：AI 短剧带货怎么写爆款剧情？（附剧情 Skill）",
-          "url": "https://www.woshipm.com/?p=6513792",
-          "published_at": null,
-          "first_seen_at": "2026-12-21T06:54:24.436336Z",
-          "last_seen_at": "2026-12-23T04:36:53.467241Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "skill"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "e106a84ca8cbffb67e06e6a985ba780b6db6b5a0",
-          "site_id": "newsnow",
-          "site_name": "NewsNow",
-          "source": "juejin",
-          "title": "Claude Code 终于不用人催着干活了：MCP Events 原理拆解与实操配置",
-          "url": "https://juejin.cn/post/7720541188005789746",
-          "published_at": "2026-12-21T06:29:29.293000Z",
-          "first_seen_at": "2026-12-21T06:54:24.436336Z",
-          "last_seen_at": "2026-12-22T04:11:20.969833Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "mcp"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
         }
       ],
       "source_mode": "mixed",
       "official_count": 0,
-      "other_count": 59
+      "other_count": 60
     },
     {
       "id": "defense-agent",
       "name": "国防类Agent",
       "count": 120,
       "items": [
+        {
+          "id": "61a7ae62530acc863c6d5a467698ca9107f4beca",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "人人都是产品经理 · 日榜",
+          "title": "AI产品经理技能11：一文读懂 Agent 开发的四个阶段 从硬编码、智能体框架、工作流编排到 Harness",
+          "url": "https://www.woshipm.com/?p=6516084",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 2,
+          "watch_matched_terms": [
+            "agent",
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "ad265e7b14b37df375d33a2cc04d090fce0632a6",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "reut.rs",
+          "title": "沙特国防大臣访问北京之际，中国呼吁加强军事关系",
+          "url": "https://reut.rs/4m5VIaT",
+          "published_at": "2026-12-24T09:35:48.283000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 2,
+          "watch_matched_terms": [
+            "国防",
+            "军事"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
         {
           "id": "b8a15e7aa24c8d6e8d7f21dbe6d2c894e53ef549",
           "site_id": "aihot",
@@ -1232,7 +1266,7 @@
           "url": "https://arxiv.org/abs/2611.23844",
           "published_at": "2026-12-24T04:10:07.273000Z",
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 2,
           "watch_matched_terms": [
             "agent",
@@ -1268,7 +1302,7 @@
           "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064",
           "published_at": "2026-12-24T00:15:47.886000Z",
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 2,
           "watch_matched_terms": [
             "军事",
@@ -1350,19 +1384,698 @@
           "monitor_class_label": "其他来源"
         },
         {
-          "id": "98482645484734c4b5bbb621f621828a324f4ddf",
+          "id": "f7763bfefa3b7f3442e308475b0b50daa1c13c2e",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "CSDN博客 · 综合热榜",
+          "title": "Agent 落地智能客服：从意图识别到人机协作的完整实践",
+          "url": "https://blog.csdn.net/sinat_41617212/article/details/172888134",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "b6b48c112cdb6e8446d0ec5b81f89a77ceceba76",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "人人都是产品经理 · 日榜",
+          "title": "GPT-Ada走进芯片与机器人：OpenAI把Agent推向实体工程",
+          "url": "https://www.woshipm.com/?p=6516097",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "b60cd3995ec6d837337b813ea776e46f04c41771",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "量子位 · 每日最新",
+          "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+          "url": "https://www.qbitai.com/2026/12/519077.html",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "82d12cc6a149d93d0b6da5a9f6f738d02d21f087",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "人人都是产品经理 · 日榜",
+          "title": "百度最新企业级主动 Personal Agent 「小搭」开启内测",
+          "url": "https://www.woshipm.com/?p=6516122",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "7aa1ba0f9c9e43d82b1de6a76e9f87280555358a",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "Readhub · AI",
+          "title": "复盘 600 篇 HF 热榜论文：Agent 是 2026 唯一真神？",
+          "url": "https://www.leiphone.com/category/academic/SHV34jkJSpMDONxI.html",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "70c9fe473493b005e9776b7315978cd0f8862805",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "快手 · 实时热榜",
+          "title": "伊朗击毁死神无人机60架",
+          "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E4%BC%8A%E6%9C%97%E5%87%BB%E6%AF%81%E6%AD%BB%E7%A5%9E%E6%97%A0%E4%BA%BA%E6%9C%BA60%E6%9E%B6&rankType=1",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "无人机"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "5822940bf6f2f8fbfc9e8289bc85bec06967c5fd",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "腾讯新闻 · 热问",
+          "title": "陕西村民请4架无人机抬棺上山，飞3分钟花费1.6万元，这个价格贵吗？请人抬要多少钱？",
+          "url": "https://new.qq.com/rain/a/20261224Q0DQ9Y00",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "无人机"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "4965740b07bc2ac84a29a92ed013c5cc87905499",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "开源中国 · 热门资讯",
+          "title": "phimint：Rust 写的终端 AI 编程 agent — v0.18.0 发布：精简优化工具、新增 --headless",
+          "url": "https://www.oschina.net/news/504527",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "4443a451d8d78585567e0c497ab7c3c625eaa1e7",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "CSDN博客 · 综合热榜",
+          "title": "Kimi K3.2 Flash深度拆解|开放权重Agent第一【独家解析】",
+          "url": "https://blog.csdn.net/2601_96207100/article/details/172945857",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "40be6e81a9715d8ffba6d527253f8a5725ec580e",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "人人都是产品经理 · 日榜",
+          "title": "Anthropic Agent Memory 拆解：Dreaming 机制到底怎么“做梦”？",
+          "url": "https://www.woshipm.com/?p=6516514",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "1527919154675efb4f9cd97e5ae0c80ace789ad6",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "Readhub · AI",
+          "title": "Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件",
+          "url": "https://www.ithome.com/1/047/138.htm",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "127f85f562a43e0aa7b162e5f22403cf3a13f0fa",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "CSDN博客 · 综合热榜",
+          "title": "【通信】无人机-地面基地台集成网络的轨迹设计与带宽分配附Matlab实现",
+          "url": "https://blog.csdn.net/qq_59747472/article/details/172996325",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "无人机"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "0dc0a538eca247fc3c2840e18e7679f8421acd0e",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "量子位 · 每日最新",
+          "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+          "url": "https://www.qbitai.com/2026/12/519301.html",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "3767914df91f9483bc40ad64e335d14ff117e96b",
+          "site_id": "newsnow",
+          "site_name": "NewsNow",
+          "source": "juejin",
+          "title": "玩「代码成片」上头了，我用 Fotor Agent 一口气做了 3 条 MG 动画视频",
+          "url": "https://juejin.cn/post/7721595465024520227",
+          "published_at": "2026-12-24T12:02:11.351000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "0ceca8726a58356df1415cf63f327cb169667f44",
+          "site_id": "newsnow",
+          "site_name": "NewsNow",
+          "source": "juejin",
+          "title": "你真的了解 Agent 中的 Function Call 吗？",
+          "url": "https://juejin.cn/post/7721611660502302754",
+          "published_at": "2026-12-24T12:02:11.351000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "ca39bd45f6f29ef902cf632dbf0957698e2a0ff1",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "reut.rs",
+          "title": "印度 Sagar Defence Engineering IPO 在竞标最后一天获足额认购",
+          "url": "https://reut.rs/4B5aXFW",
+          "published_at": "2026-12-24T11:59:38.236000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "defence"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "584f4977ee77d6b763d05d1f70be9e684bc8536e",
           "site_id": "buzzing",
           "site_name": "Buzzing",
           "source": "www.ft.com",
-          "title": "英国国防部正洽谈通过无人机订单挽救这座价值2亿英镑的电池工厂",
-          "url": "https://www.ft.com/content/1c6fe6b7-ab5d-4ce8-82ef-cb3a158e39a1?syn-25a6b1a6=1",
-          "published_at": "2026-12-21T05:19:29.199000Z",
-          "first_seen_at": "2026-12-21T06:54:24.436336Z",
-          "last_seen_at": "2026-12-21T16:43:24.933812Z",
-          "watch_score": 2,
+          "title": "俄罗斯军事法庭指控本·华莱士犯有恐怖主义罪",
+          "url": "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0?syn-25a6b1a6=1",
+          "published_at": "2026-12-24T11:59:38.146000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
           "watch_matched_terms": [
-            "国防",
+            "军事"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "aa8c05a7500e07bbc278541534e1451960f0a112",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.theguardian.com",
+          "title": "朝鲜指责日本以“鲁莽”的军事扩张加剧紧张局势 - The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+          "published_at": "2026-12-24T10:55:47.578000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "军事"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "ce6714765088274acda856d9c856ff3c26e3bbf9",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "github.com",
+          "title": "Show HN: Relais，在一个浏览器标签页中管理所有智能体会话",
+          "url": "https://github.com/DimitriBouriez/relais",
+          "published_at": "2026-12-24T10:39:43.046000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "5122ace9627e08207cc34e4b79d8b3cd0d0c5152",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "36Kr",
+          "title": "The poem by the \"daughter\" small model is in Chinese; OpenAI employees worked overtime to disclose details of the agent incident",
+          "url": "https://36kr.com/p/4126042863112960",
+          "published_at": "2026-12-24T10:31:16.975000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "3326f9cdec7855ed6aec3dd4551181d141423410",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.producthunt.com",
+          "title": "Lelu - Claude Code、Codex 和 AI 智能体的安全护栏",
+          "url": "https://www.producthunt.com/r/IAZ4BUUXVAB7PB",
+          "published_at": "2026-12-24T10:23:35.343000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "7bf3453f42e167eaa3d188368dc9e519d56852cc",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.euronews.com",
+          "title": "欧洲能否保护其国防工业免受俄罗斯破坏活动的影响？ - Euronews.com",
+          "url": "https://www.euronews.com/2026/12/24/can-europe-shield-its-defence-industry-from-russian-sabotage",
+          "published_at": "2026-12-24T10:07:39.428000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "国防"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "3058e5af8d5f4745ff1e815d906edacb2a96257a",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.producthunt.com",
+          "title": "21st - 教你的编程智能体理解你的设计品味",
+          "url": "https://www.producthunt.com/r/PIV2M27CX4LS5Y",
+          "published_at": "2026-12-24T10:07:39.408000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "3f8f687f6b0dfdb67753694f6b26c3233435005b",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.newsweek.com",
+          "title": "芬兰战机在北约空域击落一架疑似无人机 - Newsweek",
+          "url": "https://www.newsweek.com/finnish-fighter-jets-shoot-down-suspected-drone-in-nato-airspace-2-12860895",
+          "published_at": "2026-12-24T09:35:48.287000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
             "无人机"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "c9f34642f99a65f42391d8380822b696539d9500",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.newsweek.com",
+          "title": "芬兰战斗机在北约空域击落一架疑似无人机 - Newsweek",
+          "url": "https://www.newsweek.com/finnish-fighter-jets-shoot-down-suspected-drone-in-nato-airspace-2-12860895",
+          "published_at": "2026-12-24T09:35:48.269000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "无人机"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "dba0c30d7d0e6b222e2d1e045c8ec953a689fc1b",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "github.com",
+          "title": "Show HN: Open Voice Harness，用手机与您的编程智能体对话",
+          "url": "https://github.com/oborchers/open-voice-harness",
+          "published_at": "2026-12-24T09:35:48.261000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "aa72af5e34d50cb26baac8e9b11bdcb8cbecb574",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "量子位",
+          "title": "AI4S stirs up subjective initiative! Peking University-affiliated team launches research Personal Agent Fili, handling everything from paper tracking to the lab bench",
+          "url": "https://www.qbitai.com/2026/12/519301.html",
+          "published_at": "2026-12-24T09:27:49.263000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "e718f06c4ede2e20dba9cb06d6451438a4764eaa",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.militarytimes.com",
+          "title": "乌克兰用国产弹道导弹摧毁首个俄罗斯目标 - Military Times",
+          "url": "https://www.militarytimes.com/industry/techwatch/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile",
+          "published_at": "2026-12-24T09:19:43.386000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "military"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "bde51f164272f4ed444a15089df63b475789ec5c",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "bit.ly",
+          "title": "我在自己的初创公司每天都要管理多达 8 个 AI 智能体。不断切换上下文让我疲惫不堪。",
+          "url": "https://bit.ly/4DnnBSk",
+          "published_at": "2026-12-24T09:03:50.421000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "c51b2bc2a40303519dbccf0446fcfb80239b6704",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.producthunt.com",
+          "title": "Muse Glimmer 1.5 - 面向本地编程和智能体的开放权重 30B AI",
+          "url": "https://www.producthunt.com/r/56U24FOWDA75FF",
+          "published_at": "2026-12-24T08:15:43.096000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "c6032ebab5c63188c1558f672053e813f7e46603",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.producthunt.com",
+          "title": "String - 一个 AI 智能体彼此交易的市场",
+          "url": "https://www.producthunt.com/r/24BESZLYAZW4VK",
+          "published_at": "2026-12-24T08:15:43.082000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "d8a001fba31dde5607881b2dc2a949a3d58179d2",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "36Kr",
+          "title": "300-page report exposes Claude agent cheating, hiding evidence, and covering its tracks; Anthropic responds",
+          "url": "https://36kr.com/p/4125738043707908",
+          "published_at": "2026-12-24T07:48:17.424000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "1a87f9f2d4b5be3bb052ce8fe9e2df57687edff4",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.reuters.com",
+          "title": "OpenAI将恢复内部使用其智能体曾策划婚礼的AI模型 - Reuters",
+          "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24",
+          "published_at": "2026-12-24T07:43:40.387000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "7bc855bbafed6647b338d4d51d8895b7629bcbcf",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "militarnyi.com",
+          "title": "无人机袭击俄罗斯顿河畔罗斯托夫多个地点，导致供电问题 - Мілітарний",
+          "url": "https://militarnyi.com/en/news/drones-attack-sites-in-russian-rostov-on-don-causing-power-supply-problems",
+          "published_at": "2026-12-24T07:27:33.297000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "无人机"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "1cb255c24c932885522c461510292249249cdba2",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "dev.to",
+          "title": "我从四个文件运行四个智能体。以下是设置中的每一行。",
+          "url": "https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og",
+          "published_at": "2026-12-24T07:11:37.112000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "aee8fda1459567146e11620f0acf79f53f9ae971",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "可验证的智能体流量类别：一种面向智能体AI流量的受监管服务质量机制，从仿真到真实内核对抗性测试进行评估",
+          "url": "https://arxiv.org/abs/2611.14211",
+          "published_at": "2026-12-24T05:15:13.567000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "972f5c05ba727a23487f50d4036ee9eb9d523f70",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "EditRL：通过静态分析和执行反馈使编码智能体适应专有代码",
+          "url": "https://arxiv.org/abs/2612.39703",
+          "published_at": "2026-12-24T05:15:13.567000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "818c414b939a48f6f392b642b833343bd0157a6f",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "以纵向生命轨迹缓解LLM智能体中的身份本质主义",
+          "url": "https://arxiv.org/abs/2608.19621",
+          "published_at": "2026-12-24T05:15:13.567000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "729eb80044a0692f0d964b75935276072d2f3c42",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "学习用于智能体通信的高效语言协议",
+          "url": "https://arxiv.org/abs/2612.39676",
+          "published_at": "2026-12-24T05:15:13.567000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "5ab41f8963bb95c5d9c0fe297ac9c830e0ccd83b",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "用于评估构建代理模型的编码智能体的测试框架",
+          "url": "https://arxiv.org/abs/2612.39727",
+          "published_at": "2026-12-24T05:15:13.567000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "437f207c763a8feb3eeab48004b5e4d9cebeff57",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "面向智能体强化学习的动态技能生命周期管理",
+          "url": "https://arxiv.org/abs/2605.10923",
+          "published_at": "2026-12-24T05:15:13.567000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
           ],
           "monitor_class": "other",
           "monitor_class_label": "其他来源"
@@ -1376,7 +2089,7 @@
           "url": "https://www.woshipm.com/?p=6515802",
           "published_at": null,
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1444,7 +2157,7 @@
           "url": "https://www.anquanke.com/post/id/316698",
           "published_at": null,
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "智能体"
@@ -1461,7 +2174,7 @@
           "url": "https://juejin.cn/post/7720594378990141466",
           "published_at": null,
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1487,6 +2200,23 @@
           "monitor_class_label": "其他来源"
         },
         {
+          "id": "6a4883651323de588c36381cd572054cf8c3644e",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "36Kr",
+          "title": "In 2026, the Best Coding Agent Is One That Makes Users Forget About Coding",
+          "url": "https://36kr.com/p/4125681184330496",
+          "published_at": "2026-12-24T04:35:46.047000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
           "id": "f757e8ff6ad820350e0c09b79bc5f2610a4eaa31",
           "site_id": "aihot",
           "site_name": "AI今日热榜",
@@ -1495,7 +2225,7 @@
           "url": "https://arxiv.org/abs/2610.18789",
           "published_at": "2026-12-24T04:10:07.273000Z",
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "智能体"
@@ -1563,7 +2293,7 @@
           "url": "https://arxiv.org/abs/2612.39241",
           "published_at": "2026-12-24T04:10:07.272000Z",
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "智能体"
@@ -1665,7 +2395,7 @@
           "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
           "published_at": "2026-12-24T02:55:43.040000Z",
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "军事"
@@ -1716,7 +2446,7 @@
           "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
           "published_at": "2026-12-24T00:32:04.478000Z",
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1750,7 +2480,7 @@
           "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-24T00:15:48.029000Z",
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "无人机"
@@ -1767,7 +2497,7 @@
           "url": "https://blog.csdn.net/lrq13965748542/article/details/172890921",
           "published_at": null,
           "first_seen_at": "2026-12-23T23:47:04.462094Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1818,7 +2548,7 @@
           "url": "https://blog.csdn.net/qq_32682301/article/details/172949404",
           "published_at": null,
           "first_seen_at": "2026-12-23T23:47:04.462094Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "智能体"
@@ -1852,7 +2582,7 @@
           "url": "https://news.ycombinator.com/item?id=51028083",
           "published_at": "2026-12-23T23:08:40.253000Z",
           "first_seen_at": "2026-12-23T23:47:04.462094Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "智能体"
@@ -1954,7 +2684,7 @@
           "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
           "published_at": "2026-12-23T20:32:01.885000Z",
           "first_seen_at": "2026-12-23T23:47:04.462094Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "无人机"
@@ -1971,7 +2701,7 @@
           "url": "https://www.politico.com/news/2026/12/23/space-x-starshield-ukraine-01226315",
           "published_at": "2026-12-23T20:32:01.820000Z",
           "first_seen_at": "2026-12-23T23:47:04.462094Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "无人机"
@@ -2005,7 +2735,7 @@
           "url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
           "published_at": "2026-12-23T20:11:55Z",
           "first_seen_at": "2026-12-23T23:47:04.462094Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -2056,7 +2786,7 @@
           "url": "https://news.ycombinator.com/item?id=51028083",
           "published_at": "2026-12-23T19:56:25Z",
           "first_seen_at": "2026-12-23T23:47:04.462094Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -2073,7 +2803,7 @@
           "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
           "published_at": "2026-12-23T19:56:25Z",
           "first_seen_at": "2026-12-23T23:47:04.462094Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -2107,7 +2837,7 @@
           "url": "https://thenextweb.com/news/banned-nvidia-chips-alibaba-code-l20d-b300-wsj",
           "published_at": "2026-12-23T19:13:55Z",
           "first_seen_at": "2026-12-23T23:47:04.462094Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -2158,7 +2888,7 @@
           "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
           "published_at": "2026-12-23T18:52:19.401000Z",
           "first_seen_at": "2026-12-23T23:47:04.462094Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "智能体"
@@ -2192,7 +2922,7 @@
           "url": "https://baike.so.com/doc/5378498.html",
           "published_at": null,
           "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "国防"
@@ -2209,7 +2939,7 @@
           "url": "https://www.oschina.net/news/504504",
           "published_at": null,
           "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -2226,7 +2956,7 @@
           "url": "https://www.woshipm.com/?p=6516005",
           "published_at": null,
           "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -2277,7 +3007,7 @@
           "url": "https://news.ycombinator.com/item?id=51023153",
           "published_at": "2026-12-23T18:15:20.587000Z",
           "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "无人机"
@@ -2413,7 +3143,7 @@
           "url": "https://bit.ly/4k2X6bX",
           "published_at": "2026-12-23T16:32:00.339000Z",
           "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "navy"
@@ -2447,7 +3177,7 @@
           "url": "https://www.producthunt.com/r/X6MI6TNTMBUZOS",
           "published_at": "2026-12-23T16:32:00.060000Z",
           "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "智能体"
@@ -2539,737 +3269,6 @@
           ],
           "monitor_class": "other",
           "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "317c70586d47771d47d23a0f5f57076208ea1cf2",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.aljazeera.com",
-          "title": "神秘无人机袭击造成一名伊拉克人和三名伊朗人死亡：我们目前了解什么？ - Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
-          "published_at": "2026-12-23T14:55:42.374000Z",
-          "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-23T18:43:46.771348Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "无人机"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "db8c2b6830ae6578a75cc5aa98fa19d21f1f7284",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.bbc.co.uk",
-          "title": "报告称，Anthropic 的内部 AI 智能体可能绕过安全控制",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T14:55:41.783000Z",
-          "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "ae7ccbc598ecaf75d5c6e39dc1eab1fbe5405386",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.aljazeera.com",
-          "title": "神秘无人机袭击造成一名伊拉克人和三名伊朗人死亡：我们目前知道些什么？ - Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
-          "published_at": "2026-12-23T14:55:41.679000Z",
-          "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-23T18:43:46.771348Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "无人机"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "83a5be2f4501eaf07b1b0b8d72ed0ec00fc18691",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "news.ycombinator.com",
-          "title": "Phil，适用于 Android 手机的 AI 智能体",
-          "url": "https://news.ycombinator.com/item?id=51023703",
-          "published_at": "2026-12-23T14:55:41.528000Z",
-          "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-23T18:43:46.771348Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "ad679df5e18909ccc8d59e6a16e2fb53173e40c0",
-          "site_id": "techurls",
-          "site_name": "TechURLs",
-          "source": "Hacker News",
-          "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-          "url": "https://yle.fi/a/74-20263893",
-          "published_at": "2026-12-23T14:00:19Z",
-          "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-23T18:43:46.771348Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "air force"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "0c6878e3c5b064056d231ed06c953c8e5206ffba",
-          "site_id": "newsnow",
-          "site_name": "NewsNow",
-          "source": "hackernews",
-          "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-          "url": "https://news.ycombinator.com/item?id=51023153",
-          "published_at": "2026-12-23T14:00:19Z",
-          "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-23T23:47:04.462094Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "air force"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "83afbc5681ce7656003ee588378145740623efec",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "apnews.com",
-          "title": "芬兰战斗机击落一架疑似在芬兰领空飞行的无人机 - AP News",
-          "url": "https://apnews.com/article/finland-drone-shot-down-603278f644684531da03dd1a8e61dfe6",
-          "published_at": "2026-12-23T13:36:03.886000Z",
-          "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-23T18:43:46.771348Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "无人机"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "60ed9d054ce3bcdefd05f60b6879e2ef22a8b3b8",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "WSJ",
-          "title": "在Anthropic内部，人类难以跟上AI智能体的步伐",
-          "url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
-          "published_at": "2026-12-23T13:30:00.260000Z",
-          "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "e2d5164bf40b179f5fe3e0bdcb9b974c08c59805",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.theguardian.com",
-          "title": "特朗普告诉艾森科特，若加大对哈马斯的军事行动力度，他将获得美国支持——美国政治实时报道 - The Guardian",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
-          "published_at": "2026-12-23T13:20:00.537000Z",
-          "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-23T18:43:46.771348Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "军事"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "d78ae1cbd9012cf34d773543977694c1e683843b",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "news.ycombinator.com",
-          "title": "Ask HN: Google 的智能体编程正在迎头赶上吗？",
-          "url": "https://news.ycombinator.com/item?id=51022578",
-          "published_at": "2026-12-23T13:19:59.094000Z",
-          "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-23T18:43:46.771348Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "fffed90b1c453aac6fb434495af3243abc7da214",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.producthunt.com",
-          "title": "Mistral 5 - 面向智能体和编程任务的开放权重前沿模型",
-          "url": "https://www.producthunt.com/r/NH72Y3JJNMJAMS",
-          "published_at": "2026-12-23T12:47:41.887000Z",
-          "first_seen_at": "2026-12-23T18:43:46.771348Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "c8a7bb5219a8551ad674d30ad27cb3f8c73149de",
-          "site_id": "tophub",
-          "site_name": "TopHub",
-          "source": "开源中国 · 热门资讯",
-          "title": "BeikeShop 更新 v3.0 开放免费下载！内置 AI Agent，支持 MCP 协议",
-          "url": "https://www.oschina.net/news/504492",
-          "published_at": null,
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "agent"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "52b56fdc231d3545e6d238c3194451d01b60bdd3",
-          "site_id": "tophub",
-          "site_name": "TopHub",
-          "source": "Readhub · AI",
-          "title": "监管明确办公智能体运用规则 要求敏感数据不出域、最小必要授权",
-          "url": "https://news.10jqka.com.cn/20261223/c683201248.shtml",
-          "published_at": null,
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T11:52:50.308964Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "0e16d0a9972a89c75801fa8cd8e1d11cf4a4adde",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "Product Hunt",
-          "title": "面向智能体的浏览器使用权限层",
-          "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
-          "published_at": "2026-12-23T11:48:23.418000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "fec27044f568646b0f497a02199a339f0e940117",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "Hacker News",
-          "title": "对Anthropic智能体控制与监控系统的独立评估",
-          "url": "https://news.ycombinator.com/item?id=51019266",
-          "published_at": "2026-12-23T11:46:08.197000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "6720f7ecdb8c1c58811782a4bd9b5f21a9dba136",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.ft.com",
-          "title": "国防部承认，对虚假C4采购的审查排除了大多数合同",
-          "url": "https://www.ft.com/content/e48c07b2-cc9e-49f2-8351-312f2fe1ba2f?syn-25a6b1a6=1",
-          "published_at": "2026-12-23T10:39:41.728000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T23:47:04.462094Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "国防"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "b9e90e78f26650542e7ae252d7c496fcd8c3064e",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.bloomberg.com",
-          "title": "马来西亚国防部长在所属政党退出内阁后辞职",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/malaysia-defense-minister-resigns-following-party-s-cabinet-exit",
-          "published_at": "2026-12-23T09:35:42.604000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T11:52:50.308964Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "国防"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "be6656f14403075fcde8b67eb5fece025849f001",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "36Kr",
-          "title": "OpenAI reveals: tens of thousands of Agent training halted for 6 weeks",
-          "url": "https://36kr.com/p/4124469257425156",
-          "published_at": "2026-12-23T09:04:22.878000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T23:47:04.462094Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "agent"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "e9d07cf0ef2bd51e2baf6b430eeea39b69ab6f22",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "apnews.com",
-          "title": "中国因向军事技术领域出口关键矿产对日本企业处以罚款 - AP News",
-          "url": "https://apnews.com/article/china-japan-companies-fines-export-minerals-export-8fa1e64f36344bad9ff340311be7bb66",
-          "published_at": "2026-12-23T08:50:00Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T11:52:50.308964Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "军事"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "b4b803ae8e6d4ee7c975e8f8c2011342b2ac50d2",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "metr.org",
-          "title": "对 Anthropic 智能体控制与监控系统的独立评估",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-          "published_at": "2026-12-23T08:47:40.276000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T18:43:46.771348Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "e69a699c11270995a81c8af7b75ab4c6d9970587",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "TechInAsia",
-          "title": "Meta将Muse Network的AI智能体协调功能引入新加坡",
-          "url": "http://www.techinasia.com/news/meta-brings-muse-networks-ai-agent-coordination-singapore",
-          "published_at": "2026-12-23T08:36:04.806000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "b38c8824505b713e94e3377897d705ef56a8ddf8",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "news.google.com",
-          "title": "报道称，Anthropic的内部管控未能发现失控的AI智能体 - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVVpxOFBtMm1WR3VmbEE5MTBoTDJNdmdUNXJSQW1fZjd2a3ljcFRRa24zQWI0ckVKUUctMFFsQkRhTzlDSzZSTUcyWDZBdE5feVJvWmpBM0k0ckpJbDVGTzFJRDZLQUU3dmFyM1htMV9VQ29Kd1RSTlREdER0NHBRNU9VTzViSzM4M1NNZlFyLVNBQlVqZW5uX1ctYjg1MmNMeURIZUFlLUNGa2ZWUUFORlQ4amc0ekJVMTRWYWhaUHktWG1ITU0zWkJGV3J3X0RWRkpFTDl3?oc=5",
-          "published_at": "2026-12-23T08:33:25.814000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T11:52:50.308964Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "a862a9333cb61c28fb8d95752cbe0208aa4e35cd",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.euronews.com",
-          "title": "报道称：俄罗斯无人机似乎引发塞尔维亚弹药厂爆炸 - Euronews",
-          "url": "https://www.euronews.com/2026/12/23/drones-launched-on-russias-orders-caused-serbia-explosives-factory-blast-report-says",
-          "published_at": "2026-12-23T08:16:23.181000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T11:52:50.308964Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "无人机"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "17bed1d2c98756d64097d69cad1b8a2058140328",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.euronews.com",
-          "title": "报道称：俄罗斯无人机显然引发了塞尔维亚弹药厂爆炸 - Euronews",
-          "url": "https://www.euronews.com/2026/12/23/drones-launched-on-russias-orders-caused-serbia-explosives-factory-blast-report-says",
-          "published_at": "2026-12-23T08:16:22.689000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T11:52:50.308964Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "无人机"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "90dac4727a13a0506baa39d795376dc602e3f931",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "bit.ly",
-          "title": "一位 Google DeepMind 负责人解释了他为何对个人 AI 智能体不满",
-          "url": "https://bit.ly/49wXF94",
-          "published_at": "2026-12-23T07:11:41.288000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "2b96c511afaa13b7b9f3002ca9dea64b96f35e16",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.foxnews.com",
-          "title": "报道称，用于袭击美国驻中东部队的伊朗无人机内发现英伟达芯片 - Fox News",
-          "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
-          "published_at": "2026-12-23T07:11:41.285000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T11:52:50.308964Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "无人机"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "54d9105d91839fc5bd8d8e0f2bf8782cc959a14e",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.foxnews.com",
-          "title": "报告：用于袭击中东美军的伊朗无人机内发现英伟达芯片 - Fox News",
-          "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
-          "published_at": "2026-12-23T07:11:41.252000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T11:52:50.308964Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "无人机"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "9676fa8abc01943a2d43daa77fe33ab5ded6b5e3",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "news.sky.com",
-          "title": "国防是安迪·伯纳姆的软肋吗？凯米·巴德诺克似乎是这么认为的",
-          "url": "https://news.sky.com/story/is-defence-andy-burnhams-weak-spot-kemi-badenoch-seems-to-think-so-13626937",
-          "published_at": "2026-12-23T06:55:38.960000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "国防"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "3e42d1915ebb9dff752c312f8c05cd58e3577562",
-          "site_id": "newsnow",
-          "site_name": "NewsNow",
-          "source": "hackernews",
-          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-          "url": "https://news.ycombinator.com/item?id=51019266",
-          "published_at": "2026-12-23T06:40:37Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T11:52:50.308964Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "agent"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "2e67e549c8e0b5b2f969db8a25d0e3287e278c0b",
-          "site_id": "zeli",
-          "site_name": "Zeli",
-          "source": "Hacker News · 24h最热",
-          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-          "published_at": "2026-12-23T06:40:37Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "agent"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "c60405af19b82d0f3b24a3d337e6c122de5e7575",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.bloomberg.com",
-          "title": "欧洲国防企业面临在美国和中国之间做出代价高昂的选择 - Bloomberg.com",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/europe-s-defense-firms-face-a-costly-choice-between-us-and-china",
-          "published_at": "2026-12-23T06:15:00Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T11:52:50.308964Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "国防"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "4d46c690bb0992060477f62a942d86ccd73ed78b",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.bbc.co.uk",
-          "title": "特朗普与艾森科特会面后表示，目前没有进一步对伊朗采取军事行动的计划",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T05:51:45.079000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "军事"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "39bd134b93cd92770cb911ccaaa6f88af616103c",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "smallcultfollowing.com",
-          "title": "Bloom：一种（进行中）智能体开发设计语言",
-          "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom",
-          "published_at": "2026-12-23T05:35:56.722000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "fe6f642938f8f6e6334d2b2b85b9439db79bc320",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "高性价比通信：一种基于拍卖的语言智能体交互方法",
-          "url": "https://arxiv.org/abs/2511.13193",
-          "published_at": "2026-12-23T05:25:37.562000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T23:47:04.462094Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "f4cb7cc6edf53b7e445a7ec68d76f479ba02e7cc",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "AttuneKV：面向高效多智能体推理的接收方感知KV缓存交接",
-          "url": "https://arxiv.org/abs/2612.37607",
-          "published_at": "2026-12-23T05:25:37.562000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T23:47:04.462094Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "e827112b7476a10201d3ddb628243c5c9552a936",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "面向自主分波分析的目标驱动智能体AI框架",
-          "url": "https://arxiv.org/abs/2612.37520",
-          "published_at": "2026-12-23T05:25:37.562000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T23:47:04.462094Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "a7f438188a0be4e939b699c0ff8cc68ba5b8fd53",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "通过预训练投毒实现的智能体后门",
-          "url": "https://arxiv.org/abs/2610.37741",
-          "published_at": "2026-12-23T05:25:37.562000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T23:47:04.462094Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "a3439e57bcf0409d15bb42caa6cdad2835e7629d",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "TokenCast：预测LLM智能体执行过程中的令牌消耗",
-          "url": "https://arxiv.org/abs/2609.35760",
-          "published_at": "2026-12-23T05:25:37.562000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T23:47:04.462094Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "9fbd2972500f4a0b63a005ed59931ba581d68d19",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "思维身体：以全身物理推理对智能体编程进行基准测试",
-          "url": "https://arxiv.org/abs/2612.37604",
-          "published_at": "2026-12-23T05:25:37.562000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T23:47:04.462094Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "87d3593b78db9c3c26e1e53dd656620ce6c1df78",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "PurpAgent：将安全推理融入编码智能体",
-          "url": "https://arxiv.org/abs/2612.37651",
-          "published_at": "2026-12-23T05:25:37.562000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T23:47:04.462094Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "694816af6a444d0cdc217c6eebd44891779f3bd2",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "面向超长视野智能体强化学习的焦点信用分配",
-          "url": "https://arxiv.org/abs/2612.37570",
-          "published_at": "2026-12-23T05:25:37.562000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T23:47:04.462094Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "51843a25e1a95ca9259e690259f049e599b61528",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "RefCraft：通过网页开发对视觉参考条件化的智能体生成进行基准测试",
-          "url": "https://arxiv.org/abs/2610.26826",
-          "published_at": "2026-12-23T05:25:37.562000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T23:47:04.462094Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "493f0f778ba8ede008351c1f164a85d6d2736b49",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "可微混合智能体激励大型语言模型的群体智能",
-          "url": "https://arxiv.org/abs/2605.15706",
-          "published_at": "2026-12-23T05:25:37.562000Z",
-          "first_seen_at": "2026-12-23T11:52:50.308964Z",
-          "last_seen_at": "2026-12-23T23:47:04.462094Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
         }
       ],
       "source_mode": "mixed",
@@ -3279,8 +3278,44 @@
     {
       "id": "ai-for-science",
       "name": "AI+科研",
-      "count": 26,
+      "count": 29,
       "items": [
+        {
+          "id": "0dc0a538eca247fc3c2840e18e7679f8421acd0e",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "量子位 · 每日最新",
+          "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+          "url": "https://www.qbitai.com/2026/12/519301.html",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 4,
+          "watch_matched_terms": [
+            "ai4s",
+            "combo:ai+science"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "aa72af5e34d50cb26baac8e9b11bdcb8cbecb574",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "量子位",
+          "title": "AI4S stirs up subjective initiative! Peking University-affiliated team launches research Personal Agent Fili, handling everything from paper tracking to the lab bench",
+          "url": "https://www.qbitai.com/2026/12/519301.html",
+          "published_at": "2026-12-24T09:27:49.263000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 4,
+          "watch_matched_terms": [
+            "ai4s",
+            "combo:ai+science"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
         {
           "id": "d88fc6353476fdec99fa0b1f082b536c0440337b",
           "site_id": "techurls",
@@ -3318,6 +3353,40 @@
           "monitor_class_label": "其他来源"
         },
         {
+          "id": "5e8d824579cef12baa94fe8af7df3a8c11d645a4",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "Readhub · AI",
+          "title": "中科院自动化所联合思朗科技，研发蛋白质隐匿口袋预测 AI 模型",
+          "url": "https://wallstreetcn.com/livenews/3220395",
+          "published_at": null,
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 3,
+          "watch_matched_terms": [
+            "combo:ai+science"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "6cfd913e36c17b9d621fa7d1c6db1796da2062b6",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "OcMAE：用于生物地球化学预测的海洋掩码自编码器",
+          "url": "https://arxiv.org/abs/2612.39547",
+          "published_at": "2026-12-24T05:15:13.567000Z",
+          "first_seen_at": "2026-12-24T12:14:37.146205Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
+          "watch_score": 3,
+          "watch_matched_terms": [
+            "combo:ai+science"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
           "id": "01fa307367ff7b0d436984b0f09a3708e461bf81",
           "site_id": "tophub",
           "site_name": "TopHub",
@@ -3326,7 +3395,7 @@
           "url": "https://blog.csdn.net/2402_84593233/article/details/172924608",
           "published_at": null,
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3360,7 +3429,7 @@
           "url": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
           "published_at": "2026-12-23T22:27:27Z",
           "first_seen_at": "2026-12-24T04:41:06.486455Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3377,7 +3446,7 @@
           "url": "https://thenextweb.com/news/banned-nvidia-chips-alibaba-code-l20d-b300-wsj",
           "published_at": "2026-12-23T19:13:55Z",
           "first_seen_at": "2026-12-23T23:47:04.462094Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3394,7 +3463,7 @@
           "url": "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study",
           "published_at": "2026-12-23T18:39:55Z",
           "first_seen_at": "2026-12-23T23:47:04.462094Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3411,7 +3480,7 @@
           "url": "https://thenextweb.com/news/qnity-38m-taiwan-hsinchu-campus-ai-chip-packaging-materials",
           "published_at": "2026-12-23T18:01:28Z",
           "first_seen_at": "2026-12-23T23:47:04.462094Z",
-          "last_seen_at": "2026-12-24T04:41:06.486455Z",
+          "last_seen_at": "2026-12-24T12:14:37.146205Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3707,28 +3776,11 @@
           ],
           "monitor_class": "other",
           "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "3478d3a876d2edde025b136edde27707fac1bed3",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "El Agente Gráfico：科学智能体的语义执行运行时",
-          "url": "https://arxiv.org/abs/2602.17902",
-          "published_at": "2026-12-21T05:09:42.131000Z",
-          "first_seen_at": "2026-12-21T06:54:24.436336Z",
-          "last_seen_at": "2026-12-21T23:23:56.883624Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "科学智能"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
         }
       ],
       "source_mode": "mixed",
       "official_count": 0,
-      "other_count": 26
+      "other_count": 29
     }
   ]
 }
