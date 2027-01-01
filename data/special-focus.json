@@ -1,14 +1,16 @@
 {
-  "generated_at": "2026-12-31T23:34:39.468692Z",
+  "generated_at": "2027-01-01T04:10:08.764067Z",
   "window_days": 3,
-  "source_generated_at": "2026-12-31T23:30:29.017110Z",
+  "source_generated_at": "2027-01-01T04:05:58.678032Z",
   "source_window_hours": 24,
   "source_topic_filter": "ai_tech_robotics",
   "output_name": "special-focus",
   "section_count": 6,
-  "total_items": 196,
-  "official_error_count": 0,
-  "official_errors": [],
+  "total_items": 194,
+  "official_error_count": 1,
+  "official_errors": [
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UCQRc3PMlCsoodxbR4IsglKQ: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCQRc3PMlCsoodxbR4IsglKQ"
+  ],
   "sections": [
     {
       "id": "openclaw",
@@ -31,7 +33,7 @@
     {
       "id": "knowledge-graph",
       "name": "知识图谱",
-      "count": 7,
+      "count": 9,
       "items": [
         {
           "id": "30f7ff3abb7a1cbfd223db44828709a83a7b02f5",
@@ -88,6 +90,40 @@
           "monitor_class_label": "其他来源"
         },
         {
+          "id": "b4e6369f554e6103801c3e96e67bbf5640b74d6c",
+          "site_id": "newsnow",
+          "site_name": "NewsNow",
+          "source": "juejin",
+          "title": "TEA 架构与实践：用持久脚本运行时和 Markdown 图谱重构移动端 AI 测试",
+          "url": "https://juejin.cn/post/7725032982894411810",
+          "published_at": "2027-01-01T03:58:10.240000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "图谱"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "f402710b43f0147ea8bfcdeec62fc218ee10fab4",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "apparatus.p10node.org",
+          "title": "Show HN: Apparatus – 基于端口的装置设置科学仪器图谱",
+          "url": "https://apparatus.p10node.org",
+          "published_at": "2026-12-31T23:56:30.188000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "图谱"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
           "id": "dad9ec59aa96f6a180467cc7ebdd2ceb51d5048a",
           "site_id": "buzzing",
           "site_name": "Buzzing",
@@ -96,7 +132,7 @@
           "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
           "published_at": "2026-12-31T16:13:47.542000Z",
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "图谱"
@@ -158,12 +194,12 @@
       ],
       "source_mode": "mixed",
       "official_count": 0,
-      "other_count": 7
+      "other_count": 9
     },
     {
       "id": "skills",
       "name": "Skills",
-      "count": 43,
+      "count": 40,
       "items": [
         {
           "id": "e45ab9a07c97d446a11ccd2a2a5a1a533c8f20d3",
@@ -174,7 +210,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue118",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 2,
           "watch_matched_terms": [
             "skills",
@@ -192,7 +228,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue120",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 2,
           "watch_matched_terms": [
             "mcp",
@@ -233,6 +269,40 @@
           "watch_matched_terms": [
             "mcp",
             "技能"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "1830b304c86fcc1b30c9915982676f6493f98f95",
+          "site_id": "newsnow",
+          "site_name": "NewsNow",
+          "source": "juejin",
+          "title": "25 个官方 MCP 还没开口就烧 31 万 Token，乱截断反而贵 13.27%：Coding Agent 上下文与 KV 缓存避坑实测",
+          "url": "https://juejin.cn/post/7724586589321773099",
+          "published_at": "2027-01-01T03:58:10.240000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "mcp"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "99e45ccb5301f71d3d6743834ba200a93fe2f2e0",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "github.com",
+          "title": "Show HN: ZeroBloc MCP：为网页游戏提供离线纹理、精灵图、音频和视觉 QA",
+          "url": "https://github.com/GeoffreyKnobloch/zerobloc-mcp",
+          "published_at": "2027-01-01T03:08:28.958000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "mcp"
           ],
           "monitor_class": "other",
           "monitor_class_label": "其他来源"
@@ -280,7 +350,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue123",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "workflow"
@@ -297,7 +367,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue122",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "workflow"
@@ -314,7 +384,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue125",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "skills"
@@ -331,7 +401,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue121",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "workflow"
@@ -467,7 +537,7 @@
           "url": "https://juejin.cn/post/7724265264532340755",
           "published_at": "2026-12-31T03:08:08.647000Z",
           "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "skill"
@@ -586,7 +656,7 @@
           "url": "https://juejin.cn/post/7722767952168484900",
           "published_at": null,
           "first_seen_at": "2026-12-30T08:21:39.989835Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "mcp"
@@ -814,96 +884,11 @@
           ],
           "monitor_class": "other",
           "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "bce0babc6c0e1d58189637c21c752e140d8e616a",
-          "site_id": "tophub",
-          "site_name": "TopHub",
-          "source": "人人都是产品经理 · 日榜",
-          "title": "WorkBuddy+2技能，搞定羊年IP和表情包",
-          "url": "https://www.woshipm.com/?p=6518589",
-          "published_at": null,
-          "first_seen_at": "2026-12-29T04:02:33.296818Z",
-          "last_seen_at": "2026-12-30T01:12:41.021415Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "技能"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "a549efd7eae4418b155db667f4e39e51c7046873",
-          "site_id": "tophub",
-          "site_name": "TopHub",
-          "source": "人人都是产品经理 · 日榜",
-          "title": "踩过10个坑后，我总结了一套 Skill 开发方法",
-          "url": "https://www.woshipm.com/?p=6517816",
-          "published_at": null,
-          "first_seen_at": "2026-12-29T04:02:33.296818Z",
-          "last_seen_at": "2026-12-31T03:04:53.291233Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "skill"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "86f94e5e7b4814bb4b961a9610b4562037cf0b70",
-          "site_id": "tophub",
-          "site_name": "TopHub",
-          "source": "虎扑社区 · 步行街热帖",
-          "title": "这个技能也太搞了 哈哈哈",
-          "url": "https://bbs.hupu.com/644998187.html",
-          "published_at": null,
-          "first_seen_at": "2026-12-29T04:02:33.296818Z",
-          "last_seen_at": "2026-12-29T04:02:33.296818Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "技能"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "8fa868252a8503ee46706de26dbceecb10c1d504",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "github.com",
-          "title": "Show HN：Projects First Agent Skills——面向 AI Agent 的加密 HITL Gate",
-          "url": "https://github.com/ekanatha-urivakili/projects-first-agent-skills/blob/main/docs/demo-profiles-terminal.mp4",
-          "published_at": "2026-12-29T00:32:11.670000Z",
-          "first_seen_at": "2026-12-29T04:02:33.296818Z",
-          "last_seen_at": "2026-12-29T04:02:33.296818Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "skills"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "3a9fe21185cdeae471d7c7c35803bfbbf1f85a62",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.3d-mcp.com",
-          "title": "Show HN: 浏览器中的 3D 建模游乐场",
-          "url": "https://www.3d-mcp.com",
-          "published_at": "2026-12-29T00:15:56.108000Z",
-          "first_seen_at": "2026-12-29T04:02:33.296818Z",
-          "last_seen_at": "2026-12-29T04:02:33.296818Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "mcp"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
         }
       ],
       "source_mode": "mixed",
       "official_count": 0,
-      "other_count": 43
+      "other_count": 40
     },
     {
       "id": "defense-agent",
@@ -957,7 +942,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue119",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 2,
           "watch_matched_terms": [
             "defense",
@@ -975,7 +960,7 @@
           "url": "https://juejin.cn/post/7722831957391179817",
           "published_at": null,
           "first_seen_at": "2026-12-31T10:14:58.740557Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 2,
           "watch_matched_terms": [
             "agent",
@@ -1083,7 +1068,7 @@
           "url": "https://www.producthunt.com/r/MY5XFZEYNTXO2D",
           "published_at": "2026-12-29T16:47:46.854000Z",
           "first_seen_at": "2026-12-29T19:37:53.246703Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 2,
           "watch_matched_terms": [
             "agent",
@@ -1111,19 +1096,409 @@
           "monitor_class_label": "其他来源"
         },
         {
-          "id": "83452ce8c6b9cb08dbda31baca10928f307b42a7",
+          "id": "bb737fa9d83a8568e5c2a69455b712cba6c779ea",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "人人都是产品经理 · 日榜",
+          "title": "货拉拉MOSS-基于Harness在数据开发AI Agent的落地实践",
+          "url": "https://www.woshipm.com/?p=6520731",
+          "published_at": null,
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "75e0927574b700e39199764414f476e1b632aeb3",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "百度 · 实时热点",
+          "title": "国防部批日本大学生集体参拜靖国神社",
+          "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E9%98%B2%E9%83%A8%E6%89%B9%E6%97%A5%E6%9C%AC%E5%A4%A7%E5%AD%A6%E7%94%9F%E9%9B%86%E4%BD%93%E5%8F%82%E6%8B%9C%E9%9D%96%E5%9B%BD%E7%A5%9E%E7%A4%BE&sa=fyb_news&rsv_dl=fyb_news",
+          "published_at": null,
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "国防"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "64e82781facce87dd5f3c3df7e7ac9376dd3c3f0",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "知乎 · 热榜",
+          "title": "国防部回应「中国航母已有远离本土作战部署能力」，称辽宁舰编队远海实战化训练是年度例行性安排，怎样解读？",
+          "url": "https://www.zhihu.com/question/2122000315675437007",
+          "published_at": null,
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "国防"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "5ff368baaa2b0d7a2c4613c9378a877f70b03f84",
+          "site_id": "tophub",
+          "site_name": "TopHub",
+          "source": "36氪 · 24小时热榜",
+          "title": "2026年，大厂明星智能体产品“集体阵亡”，一个时代结束了",
+          "url": "https://www.36kr.com/p/4136016843056647",
+          "published_at": null,
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "1830b304c86fcc1b30c9915982676f6493f98f95",
+          "site_id": "newsnow",
+          "site_name": "NewsNow",
+          "source": "juejin",
+          "title": "25 个官方 MCP 还没开口就烧 31 万 Token，乱截断反而贵 13.27%：Coding Agent 上下文与 KV 缓存避坑实测",
+          "url": "https://juejin.cn/post/7724586589321773099",
+          "published_at": "2027-01-01T03:58:10.240000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "da88cb6d103a807d2748052bd06438d9e24ba7f6",
           "site_id": "buzzing",
           "site_name": "Buzzing",
-          "source": "www.nytimes.com",
-          "title": "古巴局势实时更新：美国对无人机和导弹目标发动军事打击，特朗普称",
-          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-          "published_at": "2026-12-28T23:43:36.261000Z",
-          "first_seen_at": "2026-12-29T04:02:33.296818Z",
-          "last_seen_at": "2026-12-30T08:21:39.989835Z",
-          "watch_score": 2,
+          "source": "thehill.com",
+          "title": "特朗普称古巴无人机可能抵达海湖庄园 - The Hill",
+          "url": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat",
+          "published_at": "2027-01-01T03:56:35.530000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
           "watch_matched_terms": [
-            "军事",
             "无人机"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "2b8630c2adb02d5ff23362f95fcc476a58b8bc8e",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.timesofisrael.com",
+          "title": "国防部报告称，Iron Dome 在近期试验后取得“重大飞跃” - The Times of Israel",
+          "url": "https://www.timesofisrael.com/defense-ministry-reports-major-leap-in-iron-dome-after-recent-trial",
+          "published_at": "2027-01-01T03:56:35.523000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "国防"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "a04ade33ba1ddbdb05c255b436bb3967d06e6680",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "thehill.com",
+          "title": "特朗普称，古巴无人机可能抵达海湖庄园 - The Hill",
+          "url": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat",
+          "published_at": "2027-01-01T03:56:35.355000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "无人机"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "ca4bd9cedb4f95b8b084e964382e8dd3cfb967ad",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.wsj.com",
+          "title": "美国军事干预的门槛数十年来一直在降低",
+          "url": "https://www.wsj.com/politics/national-security/cuba-strike-trump-war-powers-c5966cea",
+          "published_at": "2027-01-01T03:24:36.975000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "军事"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "e53ffc4a976f64df5719d56164480825c400e68b",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "安全 $\\times$ 安保：AgentS$^2$Range——评估基于智能体系统的长程网络攻击",
+          "url": "https://arxiv.org/abs/2612.50228",
+          "published_at": "2027-01-01T03:14:25.594000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "acea8fb51d2363ad8d5c95b0afe9fd12c0775ac1",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "LaMR：面向长时程推荐智能体的潜在记忆",
+          "url": "https://arxiv.org/abs/2612.50101",
+          "published_at": "2027-01-01T03:14:25.594000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "891d8e92ee982d1baa8ad52bc5fed171b9bad1b8",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "缺失证据不触发错误：开放世界LLM智能体如何回答用户需求",
+          "url": "https://arxiv.org/abs/2609.33509",
+          "published_at": "2027-01-01T03:14:25.594000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "7a1e12b8120eb5edd1b9cdda9d3d796eeffceb0f",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "WebDevHorizon：评估编码智能体在完整Web功能交付中的表现",
+          "url": "https://arxiv.org/abs/2612.50184",
+          "published_at": "2027-01-01T03:14:25.594000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "74423bb7f2ffb08a8cecaa61c89bc11d4aa6662a",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "Vibe Trading Agent OS：一个双引擎框架，赋能传统投资者构建可信且可用的量化策略",
+          "url": "https://arxiv.org/abs/2612.48039",
+          "published_at": "2027-01-01T03:14:25.594000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "22137e9d35b370e041fcd791663acd209f9e8a81",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "TrustContrast：多智能体LLM系统中过度拒绝与信任边界的极小对比基准",
+          "url": "https://arxiv.org/abs/2612.50113",
+          "published_at": "2027-01-01T03:14:25.594000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "020c799a564228af45a21b2e8eddb11dace709e5",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "省小钱，失大像素：通过视觉对抗扰动绕过多模态智能体的价格约束",
+          "url": "https://arxiv.org/abs/2604.16515",
+          "published_at": "2027-01-01T03:14:25.594000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "7a8da8cc9cc245cc0b3f0a7d36b4b05d3db610fe",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "SCOPE：面向LLM智能体的答案空间引导信息获取",
+          "url": "https://arxiv.org/abs/2612.50002",
+          "published_at": "2027-01-01T03:14:25.593000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "218c363ac139b5002fbdf65957b2448a066f926f",
+          "site_id": "aihot",
+          "site_name": "AI今日热榜",
+          "source": "arXiv - LLM",
+          "title": "RA-Gen：使用ReAct进行多智能体任务执行的可控代码生成框架",
+          "url": "https://arxiv.org/abs/2510.08665",
+          "published_at": "2027-01-01T03:14:25.593000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "智能体"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "3d9f16396f93a6234a90f08de12b7e96d6b3a976",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.yahoo.com",
+          "title": "致命无人机威胁下，俄乌士兵寻求掩护，乌克兰战争转入地下 - Yahoo",
+          "url": "https://www.yahoo.com/news/world/articles/ukraine-war-moves-underground-russian-131701885.html",
+          "published_at": "2027-01-01T02:20:45.996000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "无人机"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "b6a1014994578d86a7f65245a670a8783219148d",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.yahoo.com",
+          "title": "俄乌战争转入地下，俄乌军队寻求躲避致命无人机 - Yahoo",
+          "url": "https://www.yahoo.com/news/world/articles/ukraine-war-moves-underground-russian-131701885.html",
+          "published_at": "2027-01-01T02:20:45.979000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "无人机"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "e1f6b9174aa84e646382203c02e3312f491f6bce",
+          "site_id": "buzzing",
+          "site_name": "Buzzing",
+          "source": "www.bbc.co.uk",
+          "title": "南非人借助无人机应对居高不下的犯罪率",
+          "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T02:04:31.769000Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "无人机"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "b70eed8628d17cd5e4069cd3dde10eab2000e85c",
+          "site_id": "newsnow",
+          "site_name": "NewsNow",
+          "source": "hackernews",
+          "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+          "url": "https://news.ycombinator.com/item?id=51141363",
+          "published_at": "2027-01-01T01:24:45Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "11755e9bf2a19a58922674e855a7856857812d76",
+          "site_id": "techurls",
+          "site_name": "TechURLs",
+          "source": "Hacker News",
+          "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+          "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+          "published_at": "2027-01-01T01:24:45Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
+          ],
+          "monitor_class": "other",
+          "monitor_class_label": "其他来源"
+        },
+        {
+          "id": "248d90bec0ffb83a23bcade63a705ac68f1e8043",
+          "site_id": "techurls",
+          "site_name": "TechURLs",
+          "source": "Techmeme",
+          "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+          "url": "https://www.techmeme.com/261231/p24",
+          "published_at": "2026-12-31T23:50:01Z",
+          "first_seen_at": "2027-01-01T04:05:58.678032Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
+          "watch_score": 1,
+          "watch_matched_terms": [
+            "agent"
           ],
           "monitor_class": "other",
           "monitor_class_label": "其他来源"
@@ -1154,7 +1529,7 @@
           "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E5%9B%BD%E9%98%B2%E9%83%A8%E8%A6%81%E6%B1%82%E7%BE%8E%E5%81%9C%E6%AD%A2%E8%A2%AD%E5%87%BB%E5%8F%A4%E5%B7%B4&rankType=1",
           "published_at": null,
           "first_seen_at": "2026-12-31T23:30:29.017110Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "国防"
@@ -1171,7 +1546,7 @@
           "url": "https://blog.csdn.net/qq_29737119/article/details/173281338",
           "published_at": null,
           "first_seen_at": "2026-12-31T23:30:29.017110Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1188,7 +1563,7 @@
           "url": "https://juejin.cn/post/7724193024435306536",
           "published_at": null,
           "first_seen_at": "2026-12-31T23:30:29.017110Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1205,7 +1580,7 @@
           "url": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals",
           "published_at": "2026-12-31T23:08:48.879000Z",
           "first_seen_at": "2026-12-31T23:30:29.017110Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "军事"
@@ -1222,7 +1597,7 @@
           "url": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984",
           "published_at": "2026-12-31T23:08:48.713000Z",
           "first_seen_at": "2026-12-31T23:30:29.017110Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "无人机"
@@ -1239,7 +1614,7 @@
           "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-31T22:20:47.091000Z",
           "first_seen_at": "2026-12-31T23:30:29.017110Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "无人机"
@@ -1273,7 +1648,7 @@
           "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
           "published_at": "2026-12-31T21:16:45.781000Z",
           "first_seen_at": "2026-12-31T23:30:29.017110Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "智能体"
@@ -1307,7 +1682,7 @@
           "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html",
           "published_at": "2026-12-31T20:12:53.878000Z",
           "first_seen_at": "2026-12-31T23:30:29.017110Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "五角大楼"
@@ -1324,7 +1699,7 @@
           "url": "https://www.nbcnews.com/politics/white-house/trump-briefed-cuban-drones-target-mar-lago-rcna617265",
           "published_at": "2026-12-31T20:12:53.176000Z",
           "first_seen_at": "2026-12-31T23:30:29.017110Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "无人机"
@@ -1341,7 +1716,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue118",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1392,7 +1767,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue122",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1426,7 +1801,7 @@
           "url": "https://www.woshipm.com/?p=6520603",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1443,7 +1818,7 @@
           "url": "https://juejin.cn/post/7723616472899633190",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1460,7 +1835,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue125",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1477,7 +1852,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue120",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1511,7 +1886,7 @@
           "url": "https://www.woshipm.com/?p=6520622",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1562,7 +1937,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue126",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1579,7 +1954,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue121",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1596,7 +1971,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue124",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1630,7 +2005,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue127",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1647,7 +2022,7 @@
           "url": "https://www.politico.com/news/2026/12/31/conspiracy-theorists-in-my-ears-former-australian-minister-casts-doubt-on-pentagon-9-11-attack-01227458",
           "published_at": "2026-12-31T18:04:50.867000Z",
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "五角大楼"
@@ -1783,7 +2158,7 @@
           "url": "https://36kr.com/p/4136016843056647",
           "published_at": "2026-12-31T13:00:12.999000Z",
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1800,7 +2175,7 @@
           "url": "https://www.oschina.net/news/504594/esr-osai-defense",
           "published_at": null,
           "first_seen_at": "2026-12-31T10:14:58.740557Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "defense"
@@ -1868,7 +2243,7 @@
           "url": "https://blog.csdn.net/sinat_41617212/article/details/173297340",
           "published_at": null,
           "first_seen_at": "2026-12-31T10:14:58.740557Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1902,7 +2277,7 @@
           "url": "https://juejin.cn/post/7723180993548779556",
           "published_at": null,
           "first_seen_at": "2026-12-31T10:14:58.740557Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1919,7 +2294,7 @@
           "url": "https://blog.csdn.net/qq_41204464/article/details/173291583",
           "published_at": null,
           "first_seen_at": "2026-12-31T10:14:58.740557Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -1953,7 +2328,7 @@
           "url": "https://www.secrss.com/articles/97187",
           "published_at": null,
           "first_seen_at": "2026-12-31T10:14:58.740557Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "国防"
@@ -1970,7 +2345,7 @@
           "url": "https://36kr.com/p/4135772738773763",
           "published_at": "2026-12-31T09:45:10.383000Z",
           "first_seen_at": "2026-12-31T10:14:58.740557Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -2021,7 +2396,7 @@
           "url": "https://www.producthunt.com/r/5GZL2J6KE75AXB",
           "published_at": "2026-12-31T08:13:33.030000Z",
           "first_seen_at": "2026-12-31T10:14:58.740557Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "智能体"
@@ -2055,7 +2430,7 @@
           "url": "https://www.qbitai.com/2026/12/520306.html",
           "published_at": "2026-12-31T06:00:47.037000Z",
           "first_seen_at": "2026-12-31T10:14:58.740557Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -2072,7 +2447,7 @@
           "url": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b",
           "published_at": "2026-12-31T05:33:38.795000Z",
           "first_seen_at": "2026-12-31T10:14:58.740557Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "无人机"
@@ -2242,7 +2617,7 @@
           "url": "https://arxiv.org/abs/2612.48633",
           "published_at": "2026-12-31T04:28:14.853000Z",
           "first_seen_at": "2026-12-31T10:14:58.740557Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "智能体"
@@ -2310,7 +2685,7 @@
           "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-31T04:13:43.990000Z",
           "first_seen_at": "2026-12-31T10:14:58.740557Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "无人机"
@@ -2344,7 +2719,7 @@
           "url": "https://www.woshipm.com/?p=6520234",
           "published_at": null,
           "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -2361,7 +2736,7 @@
           "url": "https://www.aibase.com/news/43200",
           "published_at": "2026-12-31T03:04:53.291233Z",
           "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "智能体"
@@ -2395,7 +2770,7 @@
           "url": "https://www.woshipm.com/?p=6520238",
           "published_at": null,
           "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "agent"
@@ -2412,7 +2787,7 @@
           "url": "https://www.woshipm.com/?p=6519975",
           "published_at": null,
           "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 1,
           "watch_matched_terms": [
             "智能体"
@@ -2572,397 +2947,6 @@
           ],
           "monitor_class": "other",
           "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "35943c08736b13456da7af24a16e20e3f0ede8b0",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "关注理解鸿沟：在要求智能体LLM进行外推时运用理论",
-          "url": "https://arxiv.org/abs/2612.31714",
-          "published_at": "2026-12-31T02:18:08.511000Z",
-          "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T03:04:53.291233Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "f8ad86909446854ef174a37d812e97bd9d1552fa",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "多智能体系统中的多跳记忆传播攻击",
-          "url": "https://arxiv.org/abs/2612.47304",
-          "published_at": "2026-12-31T02:18:08.510000Z",
-          "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T03:04:53.291233Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "dcf569a87741fd291f758c1e8a38d653c47f4e5f",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "arXiv - LLM",
-          "title": "基因组学中多尺度与多视图可视化的智能体创作",
-          "url": "https://arxiv.org/abs/2606.00370",
-          "published_at": "2026-12-31T02:18:08.510000Z",
-          "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T03:04:53.291233Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "d3c17cdf4aca824a14205ab687166ff247537854",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.iranintl.com",
-          "title": "以色列袭击德黑兰两处秘密军事网络设施内幕 - Iran International",
-          "url": "https://www.iranintl.com/en/202612300501",
-          "published_at": "2026-12-31T01:33:40.973000Z",
-          "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T10:14:58.740557Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "军事"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "ea6ea0c6f05fcc9d43b3d19f4564e26b8659de58",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "极客公园",
-          "title": "Grok \"Distills\" Claude, Musk Blasts Media; MiniMax Discloses Internal AI Offense-Defense Practices, Launches Cybersecurity Solution; Transformers 8 to Start Filming in 2027",
-          "url": "https://www.geekpark.net/news/376183",
-          "published_at": "2026-12-31T01:04:44.842000Z",
-          "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "defense"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "14492c3777d41d26c3b1cbd279a74a4d471e20bb",
-          "site_id": "techurls",
-          "site_name": "TechURLs",
-          "source": "TechRadar",
-          "title": "'AI has changed the physics of cyber, lowering the bar for what a single attacker with an AI agent can do': Microsoft reveals 'rare firsthand look' at the tactics used by hackers to get AI agents to sow havoc with smarter and more developed cyberattacks",
-          "url": "https://www.techradar.com/pro/ai-has-changed-the-physics-of-cyber-lowering-the-bar-for-what-a-single-attacker-with-an-ai-agent-can-do-microsoft-reveals-rare-firsthand-look-at-the-tactics-used-by-hackers-to-get-ai-agents-to-sow-havoc-with-smarter-and-more-developed-cyberattacks",
-          "published_at": "2026-12-31T00:20:00Z",
-          "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T10:14:58.740557Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "agent"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "2f876f0085f8862a428c08463a6dae4ba109e496",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.independent.co.uk",
-          "title": "特朗普暗示其军事打击背后有股市动机：“古巴集会？” - The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-stock-market-cuba-strike-b3109803.html",
-          "published_at": "2026-12-30T23:57:45.534000Z",
-          "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T03:04:53.291233Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "军事"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "0698bba0c4843a8f79f7d85c48e402a06ba6cbf2",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "notesfrompoland.com",
-          "title": "波兰总理称，被击落的无人机“毫无疑问是俄罗斯的，我会向克里姆林宫提交证据”，此前普京予以否认 - Notes From Poland",
-          "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial",
-          "published_at": "2026-12-30T23:26:37.601000Z",
-          "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T03:04:53.291233Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "无人机"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "93d530319b4585c02a881fd9de06bea86df6373b",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.reuters.com",
-          "title": "州长称，乌克兰无人机袭击造成俄罗斯边境地区库尔斯克州18人死亡 - Reuters",
-          "url": "https://www.reuters.com/world/ten-people-killed-ukrainian-attack-russias-kursk-region-governor-says-2026-12-30",
-          "published_at": "2026-12-30T23:26:37.222000Z",
-          "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T10:14:58.740557Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "无人机"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "2631f3a60827fa94e50a72b3f219b039b185cca5",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "news.usni.org",
-          "title": "五角大楼称，中国正在研究第六代舰载战斗机 - USNI News",
-          "url": "https://news.usni.org/2026/12/30/china-studying-6th-generation-carrier-fighter-says-pentagon",
-          "published_at": "2026-12-30T22:42:00Z",
-          "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T03:04:53.291233Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "五角大楼"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "6a46c413c1a4239f89f773b924710bab6efefa85",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "github.com",
-          "title": "Show HN: Ry – Diet Pi，一个用 Rust 编写的单文件编程智能体",
-          "url": "https://github.com/kodareef5/ry",
-          "published_at": "2026-12-30T22:38:48.323000Z",
-          "first_seen_at": "2026-12-31T03:04:53.291233Z",
-          "last_seen_at": "2026-12-31T03:04:53.291233Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "0086b84e4ad81185510c0036ab2b606cb5346164",
-          "site_id": "tophub",
-          "site_name": "TopHub",
-          "source": "微博 · 热搜榜",
-          "title": "古巴内部官员向美国泄露无人机照片",
-          "url": "https://s.weibo.com/weibo?q=%E5%8F%A4%E5%B7%B4%E5%86%85%E9%83%A8%E5%AE%98%E5%91%98%E5%90%91%E7%BE%8E%E5%9B%BD%E6%B3%84%E9%9C%B2%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%85%A7%E7%89%87",
-          "published_at": null,
-          "first_seen_at": "2026-12-30T22:28:50.435001Z",
-          "last_seen_at": "2026-12-30T22:28:50.435001Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "无人机"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "7d811dd58ff42542eb527d027a4dbd148c4f6710",
-          "site_id": "aihot",
-          "site_name": "AI今日热榜",
-          "source": "Hacker News",
-          "title": "Shrooms.md——给你的智能体用的娱乐性药物",
-          "url": "https://news.ycombinator.com/item?id=51120843",
-          "published_at": "2026-12-30T21:51:11.523000Z",
-          "first_seen_at": "2026-12-30T22:28:50.435001Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "36e6f5022ed9ba28b894f552e6b75e8d25b2f7dd",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.aljazeera.com",
-          "title": "苏丹战乱一周年：无人机、流离失所与饥饿数据 - Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger",
-          "published_at": "2026-12-30T21:50:54.247000Z",
-          "first_seen_at": "2026-12-30T22:28:50.435001Z",
-          "last_seen_at": "2026-12-30T22:28:50.435001Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "无人机"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "f906a4fa02758f659c907270e1bd0cbb16cf374a",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "news.ycombinator.com",
-          "title": "Show HN: Whodis – 查看哪些智能体访问了你的网站，以及它们卡在了哪里",
-          "url": "https://news.ycombinator.com/item?id=51124342",
-          "published_at": "2026-12-30T21:50:53.140000Z",
-          "first_seen_at": "2026-12-30T22:28:50.435001Z",
-          "last_seen_at": "2026-12-30T22:28:50.435001Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "智能体"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "2d79fc7baf2bb6e465942cbe430e8090da7c7878",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.reuters.com",
-          "title": "意大利将在2027年大选后再向乌克兰提供军事援助 - Reuters",
-          "url": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29",
-          "published_at": "2026-12-30T21:03:14.417000Z",
-          "first_seen_at": "2026-12-30T22:28:50.435001Z",
-          "last_seen_at": "2026-12-30T22:28:50.435001Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "军事"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "6a1900f3061284d8cd90674b71f96079ef00c9ba",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "united24media.com",
-          "title": "乌克兰新型主动防护系统首次实战测试中拦截俄罗斯无人机 - UNITED24 Media",
-          "url": "https://united24media.com/war-in-ukraine/ukraines-new-active-protection-system-intercepts-russian-drones-in-first-combat-test-25696",
-          "published_at": "2026-12-30T20:46:50.144000Z",
-          "first_seen_at": "2026-12-30T22:28:50.435001Z",
-          "last_seen_at": "2026-12-30T22:28:50.435001Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "无人机"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "62e3150e30a3a54887e9b8492da661b0cc0aa49f",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "united24media.com",
-          "title": "乌克兰新型主动防护系统在首次实战测试中拦截俄罗斯无人机 - UNITED24 Media",
-          "url": "https://united24media.com/war-in-ukraine/ukraines-new-active-protection-system-intercepts-russian-drones-in-first-combat-test-25696",
-          "published_at": "2026-12-30T20:46:50.128000Z",
-          "first_seen_at": "2026-12-30T22:28:50.435001Z",
-          "last_seen_at": "2026-12-31T03:04:53.291233Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "无人机"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "0550f9b15dc74f6192084bb1ae5b68d3fde89ef5",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.yahoo.com",
-          "title": "报道称，真主党军事首领在致命的以色列空袭前出席了订婚派对 - Yahoo",
-          "url": "https://www.yahoo.com/news/world/articles/hezbollah-military-chief-attended-engagement-120721414.html",
-          "published_at": "2026-12-30T19:26:58.432000Z",
-          "first_seen_at": "2026-12-30T22:28:50.435001Z",
-          "last_seen_at": "2026-12-30T22:28:50.435001Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "军事"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "471576e4795ef29ad8676bf6e9292aeaef5bc809",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.twz.com",
-          "title": "五角大楼报告：中国瞄准第六代舰载战斗机 - TWZ",
-          "url": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report",
-          "published_at": "2026-12-30T19:24:50Z",
-          "first_seen_at": "2026-12-30T22:28:50.435001Z",
-          "last_seen_at": "2026-12-31T03:04:53.291233Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "五角大楼"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "9433b215837f0375561d3b0c516e6bb7972fd6ff",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.washingtonpost.com",
-          "title": "五角大楼最新报告称，中国利用古巴收集美国情报 - The Washington Post",
-          "url": "https://www.washingtonpost.com/national-security/2026/12/30/china-used-cuba-collect-intelligence-us-new-pentagon-report-says",
-          "published_at": "2026-12-30T17:35:33Z",
-          "first_seen_at": "2026-12-30T22:28:50.435001Z",
-          "last_seen_at": "2026-12-31T03:04:53.291233Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "五角大楼"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "c68d09f15bbe1328e25ade2547eb6801c33ebf3f",
-          "site_id": "techurls",
-          "site_name": "TechURLs",
-          "source": "Techmeme",
-          "title": "Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death (Cassandra Dumay/Politico)",
-          "url": "https://www.techmeme.com/261230/p28",
-          "published_at": "2026-12-30T17:05:00Z",
-          "first_seen_at": "2026-12-30T22:28:50.435001Z",
-          "last_seen_at": "2026-12-31T03:04:53.291233Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "military"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "31c3ce5f8a515d16228dbf114bdf03c97c145fc2",
-          "site_id": "buzzing",
-          "site_name": "Buzzing",
-          "source": "www.ft.com",
-          "title": "五角大楼称中国推进了对台攻击方案",
-          "url": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1",
-          "published_at": "2026-12-30T16:47:42.905000Z",
-          "first_seen_at": "2026-12-30T22:28:50.435001Z",
-          "last_seen_at": "2026-12-31T03:04:53.291233Z",
-          "watch_score": 1,
-          "watch_matched_terms": [
-            "五角大楼"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
         }
       ],
       "source_mode": "mixed",
@@ -2972,7 +2956,7 @@
     {
       "id": "ai-for-science",
       "name": "AI+科研",
-      "count": 26,
+      "count": 25,
       "items": [
         {
           "id": "acbe1d627a49de03c2dbc34ec1d01ef33e0e9659",
@@ -2983,7 +2967,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue122",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 4,
           "watch_matched_terms": [
             "ai research",
@@ -3001,7 +2985,7 @@
           "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
           "published_at": "2026-12-31T22:05:10Z",
           "first_seen_at": "2026-12-31T23:30:29.017110Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3018,7 +3002,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue118",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3035,7 +3019,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue123",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3052,7 +3036,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue125",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3069,7 +3053,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue119",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3086,7 +3070,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue121",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3120,7 +3104,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue124",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3137,7 +3121,7 @@
           "url": "https://www.bestblogs.dev/en/newsletter/issue127",
           "published_at": null,
           "first_seen_at": "2026-12-31T18:09:08.800642Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3154,7 +3138,7 @@
           "url": "https://www.techmeme.com/261231/p12",
           "published_at": "2026-12-31T17:35:02Z",
           "first_seen_at": "2026-12-31T23:30:29.017110Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3188,7 +3172,7 @@
           "url": "https://www.qbitai.com/2026/12/520306.html",
           "published_at": "2026-12-31T06:00:47.037000Z",
           "first_seen_at": "2026-12-31T10:14:58.740557Z",
-          "last_seen_at": "2026-12-31T23:30:29.017110Z",
+          "last_seen_at": "2027-01-01T04:05:58.678032Z",
           "watch_score": 3,
           "watch_matched_terms": [
             "combo:ai+science"
@@ -3399,28 +3383,11 @@
           ],
           "monitor_class": "other",
           "monitor_class_label": "其他来源"
-        },
-        {
-          "id": "e2a109fd809c928379771799ed2121c96de448cb",
-          "site_id": "techurls",
-          "site_name": "TechURLs",
-          "source": "TechRadar",
-          "title": "AI is now helping spot fraud created by AI — including research from the lab of a Nobel Prize winner",
-          "url": "https://www.techradar.com/pro/ai-is-now-helping-spot-fraud-created-by-ai-including-research-from-the-lab-of-a-nobel-prize-winner",
-          "published_at": "2026-12-29T02:05:00Z",
-          "first_seen_at": "2026-12-29T04:02:33.296818Z",
-          "last_seen_at": "2026-12-29T12:06:30.561070Z",
-          "watch_score": 3,
-          "watch_matched_terms": [
-            "combo:ai+science"
-          ],
-          "monitor_class": "other",
-          "monitor_class_label": "其他来源"
         }
       ],
       "source_mode": "mixed",
       "official_count": 0,
-      "other_count": 26
+      "other_count": 25
     }
   ]
 }
